@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Press the step button to count from 0 to 9 on the 7 segment display. Press reset to go back to 0.
+A 4-bit counter made from 4 D flip-flops, plus logic gates that turn the count into the 7-segment pattern. It goes from 0 back to 9 and back.
 
 ## How to test
 
@@ -17,4 +17,4 @@ Press the step button and the 7 segment display will count from 0 to 9 and then 
 
 ## External hardware
 
-NIL
+None as it uses the demo board's 7-segment display.
