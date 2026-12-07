@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Press the step button to count from 0 to 9 on the 7 segment display. Press reset to go back to 0.
 
 ## How to test
 
-Explain how to use your project
+Press the step button and the 7 segment display will count from 0 to 9 and then back to 0. Pressing reset will set the 7 segment back to 0.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+NIL
